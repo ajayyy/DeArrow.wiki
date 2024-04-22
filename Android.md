@@ -8,7 +8,7 @@ You can then install it directly from [the Firefox Add-ons store](https://addons
 
 It's also possible to use it on a chromium browser, such as Kiwi Browser, from the [Chrome Extensions Store](https://chrome.google.com/webstore/detail/dearrow-better-titles-and/enamippconapkdmgfgjchkhakpfinmaj), but Kiwi Browser [is not recommended](https://fosstodon.org/@sponsorblock/110803883664782262).
 
-**3rd-Party:**
+**3rd-Party Apps:**
 
 - [LibreTube](https://github.com/libre-tube/LibreTube) is an Android client for Piped
 - [Clipious](https://github.com/lamarios/clipious) is an Android client for Invidious
