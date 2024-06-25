@@ -4,6 +4,8 @@ DarkViper: https://youtu.be/6QQYUnSegaU?t=259
 
 Eric Murphy: https://www.youtube.com/watch?v=rteYHxcLCZk
 
+NoTextToSpeech (vencord): https://www.youtube.com/watch?v=HED1fCEyrp8
+
 ### Articles
 
 boingboing: https://boingboing.net/2023/06/26/get-rid-of-ridiculous-faces-dearrow-extension-crowdsources-non-hideous-youtube-thumbnails.html
