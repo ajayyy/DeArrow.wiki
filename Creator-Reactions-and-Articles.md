@@ -1,12 +1,12 @@
 DarkViper: https://youtu.be/6QQYUnSegaU?t=259
 
+Robin Squares (blender person): https://www.youtube.com/watch?v=N8KaD4UYz1w
+
 # Listicle videos
 
 Eric Murphy: https://www.youtube.com/watch?v=rteYHxcLCZk
 
 NoTextToSpeech (vencord): https://www.youtube.com/watch?v=HED1fCEyrp8
-
-Robin Squares (blender person): https://www.youtube.com/watch?v=N8KaD4UYz1w
 
 ### Articles
 
