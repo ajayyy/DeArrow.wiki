@@ -8,6 +8,7 @@ It's also possible to use it on a chromium browser, such as Kiwi Browser, from t
 
 **3rd-Party Apps:**
 
+- [Morphe](https://morphe.software/) supports titles, thumbnails and submitting
 - [LibreTube](https://github.com/libre-tube/LibreTube) is an Android client for Piped
 - [Clipious](https://github.com/lamarios/clipious) is an Android client for Invidious
 - Revanced partially-supports thumbnails only (Missing support for original thumbnail votes)
